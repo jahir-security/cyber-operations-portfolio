@@ -39,3 +39,5 @@ Execution logs tracking operating system administration, offensive tooling, and 
 | 11-27-2026 | [Introduction to Snort](11-27-2026-Introduction-to-Snort.md) | Snort, IDS, HIDS, NIDS, Signature-Based Detection, Custom Rules, PCAP Analysis |
 | 11-28-2026 | [Vulnerability Scanner Overview](11-28-2026-Vulnerability-Scanner-Overview.md) | OpenVAS, Nessus, Qualys, Nexpose, CVE, CVSS, Vulnerability Scanning |
 | 11-28-2026 | [CyberChef Basics](11-28-2026-CyberChef-Basics.md) | CyberChef, Base64, Base85, Base58, Base62, URL Encoding/Decoding, Data Extraction, UNIX Timestamps |
+| 11-29-2026 | [CAPA Basics](11-29-2026-CAPA-Basics.md) | CAPA, Static Analysis, MITRE ATT&CK, MBC, MAEC, Malware Capabilities, YAML Rules |
+| 11-29-2026 | [REMnux Basics](11-29-2026-REMnux-Basics.md) | REMnux, oledump.py, VBA Macros, INetSim, Volatility 3, Memory Forensics, Strings |
