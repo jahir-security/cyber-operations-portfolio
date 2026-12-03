@@ -42,10 +42,8 @@ Execution logs tracking operating system administration, offensive tooling, and 
 | 11-29-2026 | [CAPA Basics](11-29-2026-CAPA-Basics.md) | CAPA, Static Analysis, MITRE ATT&CK, MBC, MAEC, Malware Capabilities, YAML Rules |
 | 11-29-2026 | [REMnux Basics](11-29-2026-REMnux-Basics.md) | REMnux, oledump.py, VBA Macros, INetSim, Volatility 3, Memory Forensics, Strings |
 | 11-30-2026 | [FlareVM Basics](11-30-2026-FlareVM-Basics.md) | FlareVM, concept of Static and Dynamic Analysis, PEStudio, FLOSS, PE Headers, Imported Functions, Process Explorer, Procmon, Process and Network Monitoring |
-| Date | Topic | Key Tools/Concepts |
-|---|---|---|
 | 12-01-2026 | [Security Principles](12-01-2026-Security-Principles.md) | CIA Triad, DAD Triad, Bell-LaPadula, Biba, Clark-Wilson, Defence-in-Depth, Zero Trust |
-| 12-02-2026 | [OWASP Top 10 2025 - IAAA Failures](12-02-2026-OWASP-Top-10-2025-IAAA-Failures.md) | Identity, Authentication, Authorisation, Accountability, Broken Access Control, IDOR, Session Security, Logging & Alerting |
 | 12-02-2026 | [Training Impact on Teams](12-02-2026-Training-Impact-on-Teams.md) | Cybersecurity Training, Team Development, TryHackMe Content Studio, SSO, APIs, Training ROI |
+| 12-02-2026 | [OWASP Top 10 2025 - IAAA Failures](12-02-2026-OWASP-Top-10-2025-IAAA-Failures.md) | Identity, Authentication, Authorisation, Accountability, Broken Access Control, IDOR, Session Security, Logging & Alerting |
 | 12-03-2026 | [OWASP Top 10 2025 - Application Design Flaws](12-03-2026-OWASP-Top-10-2025-Application-Design-Flaws.md) | Security Misconfigurations, Software Supply Chain, Cryptographic Failures, Insecure Design, Threat Modelling |
 | 12-03-2026 | [OWASP Top 10 2025 - Insecure Data Handling](12-03-2026-OWASP-Top-10-2025-Insecure-Data-Handling.md) | Cryptographic Failures, Injection, SSTI, Insecure Deserialization, Data Integrity |
