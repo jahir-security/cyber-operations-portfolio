@@ -4,7 +4,7 @@ Execution logs tracking the foundational TryHackMe Pre-Security path. This cover
 
 ## Execution Log
 
-| Date | Topic | Key Tools/Concepts |
+| Date [MM-DD-YYYY] | Topic | Key Tools/Concepts |
 | ---- | ----- | ------------------ |
 | 06-02-2026 to 06-15-2026| [Pre-Security Core Modules](./01-Pre-Security-Core-Modules.md) | Foundational IT Concepts |
 | 06-16-2026 | [OS Windows Fundamentals](./06-16-2026-OS-Windows-Fundamentals.md) | Windows OS Basics |
