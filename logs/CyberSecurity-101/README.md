@@ -4,7 +4,7 @@ Execution logs tracking operating system administration, offensive tooling, and 
 
 ## Execution Log
 
-| Date | Topic | Key Tools/Concepts |
+| Date [MM-DD-YYYY] | Topic | Key Tools/Concepts |
 | ---- | ----- | ------------------ |
 | 06-23-2026 | [Linux Fundamentals](./06-23-2026-Linux-Fundamentals.md) | Linux CLI, SSH, Privilege Escalation |
 | 06-25-2026 | [Cryptography & Hashing](./06-25-2026-Cryptography-Hashing.md) | Hashcat, John the Ripper, PKI |
