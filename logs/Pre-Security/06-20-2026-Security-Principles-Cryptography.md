@@ -29,4 +29,4 @@ Executed hands-on practical environments to understand both sides of the securit
 *   **Defensive Implementation:** Completed the "Defending Your City" exercise by analyzing different parts of an environment to identify specific weaknesses, followed by deploying appropriate security controls to protect the infrastructure.
 
 ## 🏆 Milestone Achieved
-*Successfully completed the TryHackMe Pre-Security Path. Transitioning to Cyber Security-101 path tomorrow.*
+*Successfully completed the TryHackMe Pre-Security Path. Transitioning to Cyber Security-101 path.*
