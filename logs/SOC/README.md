@@ -1,1 +1,17 @@
 # SOC Learning Logs
+
+This folder documents my learning journey through **SOC Level 1 path**.
+
+The focus is on understanding how a Security Operations Center works, learning the responsibilities of a SOC analyst, and gradually building practical skills in security monitoring, alert investigation, and incident response.
+
+Each writeup covers what I actually learned and practised in a room, rather than simply writing it like a study material.
+
+## Learning Progress
+
+| Date | Topic | Key Concepts |
+|---|---|---|
+| 12-04-2026 | [Meet the SOC](12-04-2026-Meet-the-SOC.md) | SOC Roles, Security Alerts, Alert Investigation, Escalation, Containment |
+| 12-04-2026 | [SOC L1 Role in an Organisation](12-04-2026-SOC-L1-Role-in-an-Organisation.md) | Blue Team, SOC Structure, L1/L2 Roles, CIRT, Internal SOC vs MSSP, Career Progression |
+
+
+**Status:** In Progress
