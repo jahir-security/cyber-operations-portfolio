@@ -8,11 +8,11 @@ Each writeup covers what I actually learned and practised in a room, rather than
 
 ## Learning Progress
 
-| Date | Topic | Key Concepts |
+| Date [MM-DD-YYYY] | Topic | Key Concepts |
 |---|---|---|
 | 12-04-2026 | [Meet the SOC](12-04-2026-Meet-the-SOC.md) | SOC Roles, Security Alerts, Alert Investigation, Escalation, Containment |
 | 12-04-2026 | [SOC L1 Role in an Organisation](12-04-2026-SOC-L1-Role-in-an-Organisation.md) | Blue Team, SOC Structure, L1/L2 Roles, CIRT, Internal SOC vs MSSP, Career Progression |
 | 12-05-2026 | [Systems as Attack Vectors](12-05-2026-Systems-as-Attack-Vectors.md) | System Vulnerabilities, Misconfigurations, Zero-Day, CVE, Patching, Supply Chain Attacks, Vulnerability Scanning, Remediation |
 
 
-**Status:** In Progress
+**Status:** In Progress.
