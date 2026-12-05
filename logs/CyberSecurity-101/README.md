@@ -47,3 +47,5 @@ Execution logs tracking operating system administration, offensive tooling, and 
 | 12-02-2026 | [OWASP Top 10 2025 - IAAA Failures](12-02-2026-OWASP-Top-10-2025-IAAA-Failures.md) | Identity, Authentication, Authorisation, Accountability, Broken Access Control, IDOR, Session Security, Logging & Alerting |
 | 12-03-2026 | [OWASP Top 10 2025 - Application Design Flaws](12-03-2026-OWASP-Top-10-2025-Application-Design-Flaws.md) | Security Misconfigurations, Software Supply Chain, Cryptographic Failures, Insecure Design, Threat Modelling |
 | 12-03-2026 | [OWASP Top 10 2025 - Insecure Data Handling](12-03-2026-OWASP-Top-10-2025-Insecure-Data-Handling.md) | Cryptographic Failures, Injection, SSTI, Insecure Deserialization, Data Integrity |
+
+**Status:** Completed on December 3, 2026.
