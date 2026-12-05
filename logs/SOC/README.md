@@ -1,6 +1,6 @@
 # SOC Learning Logs
 
-This folder documents my learning journey through **SOC Level 1 path**.
+This section documents my learning journey through **SOC Level 1 path**.
 
 The focus is on understanding how a Security Operations Center works, learning the responsibilities of a SOC analyst, and gradually building practical skills in security monitoring, alert investigation, and incident response.
 
