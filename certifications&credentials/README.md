@@ -19,7 +19,7 @@ This directory acts as the centralized repository for verified credentials, hand
 
 ## 🎯 Active Targets
 
-* **TryHackMe SOC Level 1** — *Target: January 3, 2027*
+* **TryHackMe SOC Level 1** — *Target: January 12, 2027*
 
 ---
 [← Back to Master Operations Dashboard](../README.md)
