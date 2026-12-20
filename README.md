@@ -11,7 +11,8 @@ Welcome to my cybersecurity portfolio. I am actively building hands-on skills in
 
 | Directory | Description |
 | :--- | :--- |
+| [certifications&credentials/](./certifications&credentials/) | Earned certificates, credentials and verification links. |
 | [SOC-Investigations/](./SOC-Investigations/) | Alert triage and incident investigation reports. |
 | [projects/](./projects/) | Applied security assessments and hands-on technical work. |
 | [logs/](./logs/) | Daily learning key takeaways and hands-on lab logs. |
-| [certifications&credentials/](./certifications&credentials/) | Earned certificates and verification links. |
+
