@@ -18,4 +18,4 @@ This directory acts as the centralized repository for verified credentials, hand
 * **TryHackMe SOC Level 1** — *Target: January 12, 2027*
 
 ---
-[← Back to Master Operations Dashboard](../README.md)
+[← Back to Operations Dashboard (main README)](../README.md)
