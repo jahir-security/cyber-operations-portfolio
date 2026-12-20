@@ -1,19 +1,17 @@
 # 🛡️ Cyber Operations Portfolio
 
-Welcome to my technical proof-of-work repository. I am actively developing practical expertise in network defense, systems administration, and security operations. This space serves as a verifiable, honest log of my hands-on execution and daily lab progression as I build towards an entry-level SOC Analyst role.
+Welcome to my cybersecurity portfolio. I am actively building hands-on skills in network defense, systems administration, and security operations as I work toward an entry-level SOC Analyst role. This repository documents my practical work, incident investigations, and daily learning progress.
 
-## Professional Profiles
+## Profiles
 
-* **LinkedIn:** [Jahir Ahmed Mollah](https://linkedin.com/in/jahir-ahmed)
-* **TryHackMe:** [View THM Profile](https://tryhackme.com/p/jahir.sec)
+- **LinkedIn:** [Jahir Ahmed Mollah](https://linkedin.com/in/jahir-ahmed)
+- **TryHackMe:** [jahir.sec](https://tryhackme.com/p/jahir.sec)
 
-## Certifications & Credentials
-
-* **[View Certifications & Credentials Vault](./certifications&credentials/)**
-
-## Repository Architecture
+## Repository Contents
 
 | Directory | Description |
-| --------- | ----------- |
-| [logs/](logs/README.md) | Daily execution logs categorized by operational subject (e.g., networking, Windows CLI, SOC alert triage). |
-| [projects/](projects/README.md) | Comprehensive incident response writeups and functional automation scripts. |
+| :--- | :--- |
+| [SOC-Investigations/](./SOC-Investigations/) | Alert triage and incident investigation reports. |
+| [projects/](./projects/) | Applied security assessments and hands-on technical work. |
+| [logs/](./logs/) | Daily learning key takeaways and hands-on lab logs. |
+| [certifications&credentials/](./certifications&credentials/) | Earned certificates and verification links. |
