@@ -1,16 +1,9 @@
-# 📂 Cybersecurity Projects
+# Simulated Projects
 
-This serves as a consolidated proof of my hands-on cybersecurity work. It encompasses in-depth security assessments, incident response documentation, homelab infrastructure builds, and custom automation scripts.
+Security assessments and hardening work completed in simulated environments.
 
-Whether I am investigating an attack, analyzing SIEM logs, or developing Python tools to automate SOC workflows, my focus is strictly on practical execution, verifiable results, and continuous skill development. 
-
-## 📋 Project Directory
-
-| Date | Project | Core Tech & Frameworks | Description |
+| Date | Project | Tools / Frameworks | Summary |
 | :--- | :--- | :--- | :--- |
-| **Aug 2026** | **[Security Assessment: Network Reconnaissance & Traffic Analysis](./network-reconnaissance-traffic-analysis.md)** | Nmap, tcpdump, Wireshark | Executed targeted host discovery and port scanning to map network topology, and captured traffic to identify unencrypted credential exposure. |
-| **Aug 2026** | **[Active Directory Security Hardening](./active-directory-security-hardening.md)** | Active Directory, Group Policy, PowerShell | Restructured a simulated AD domain, implemented least-privilege delegation, and enforced strict access control GPOs to eliminate administrative drift. |
-| **Jul 2026** | **[Security Assessment: Credential Strength via Hash Analysis](./credential-strength-security-assessment.md)** | Hashcat, John the Ripper, MITRE T1110 | Analyzed password hash strength to identify vulnerable credentials and provided policy enforcement recommendations. |
-
----
-*Note: This directory is actively updated as I develop new scripts, build infrastructure, and conduct threat simulations.*
+| Aug 2026 | [Network Reconnaissance & Traffic Analysis](./network-reconnaissance-traffic-analysis.md) | Nmap, tcpdump, Wireshark | Host discovery and port scanning to map network topology, plus traffic capture analysis to identify unencrypted credential exposure. |
+| Aug 2026 | [Active Directory Security Hardening](./active-directory-security-hardening.md) | Active Directory, Group Policy, PowerShell | Restructured a simulated AD domain, configured least-privilege delegation, and enforced access control GPOs to tighten permissions. |
+| Jul 2026 | [Credential Strength via Hash Analysis](./credential-strength-security-assessment.md) | Hashcat, John the Ripper, MITRE T1110 | Analyzed password hash strength to identify weak credentials and documented password policy recommendations. |
