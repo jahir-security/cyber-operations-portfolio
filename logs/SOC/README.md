@@ -16,7 +16,7 @@ Each writeup covers what I actually learned and practised in a room, rather than
 | 12-15-2026 | [During or After Alert Triage](12-15-2026-During-or-After-Alert-Triage.md) | Alert Reporting, Five Ws, Alert Escalation, L1/L2 Responsibilities, SOC Communication |
 | 12-16-2026 | [SOC Workbooks](12-16-2026-SOC-Workbooks.md) | Identity Inventory, Asset Inventory, Network Diagrams, SOC Workbooks, Enrichment, Investigation, Escalation |
 | 12-16-2026 | [SOC Metrics](12-16-2026-SOC-Metrics.md) | Alerts Count, False Positive Rate, Alert Escalation Rate, Threat Detection Rate, SLA, MTTD, MTTA, MTTR, SOC Performance Improvement |
-| 12-21-2026 | Introduction to EDR | EDR, Agent/Sensor, EDR Telemetry, Behavior/Anomaly Detection, Endpoint Isolation |
+| 12-21-2026 | [Introduction to EDR](12-21-2026-Introduction-to-EDR.md) | EDR, Agent/Sensor, EDR Telemetry, Behavior/Anomaly Detection, Endpoint Isolation |
 
 
 **Status:** In Progress.
