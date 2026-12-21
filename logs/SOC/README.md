@@ -17,6 +17,7 @@ Each writeup covers what I actually learned and practised in a room, rather than
 | 12-16-2026 | [SOC Workbooks](12-16-2026-SOC-Workbooks.md) | Identity Inventory, Asset Inventory, Network Diagrams, SOC Workbooks, Enrichment, Investigation, Escalation |
 | 12-16-2026 | [SOC Metrics](12-16-2026-SOC-Metrics.md) | Alerts Count, False Positive Rate, Alert Escalation Rate, Threat Detection Rate, SLA, MTTD, MTTA, MTTR, SOC Performance Improvement |
 | 12-21-2026 | [Introduction to EDR](12-21-2026-Introduction-to-EDR.md) | EDR, Agent/Sensor, EDR Telemetry, Behavior/Anomaly Detection, Endpoint Isolation |
+| 11-26-2026 | [Introduction to SIEM](../CyberSecurity-101/11-26-2026-Introduction-to-SIEM.md) | Security Information and Event Management basics (Completed in CyberSecurity-101) |
 
 
 **Status:** In Progress.
