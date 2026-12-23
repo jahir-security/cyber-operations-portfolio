@@ -17,7 +17,7 @@ An overview of the `Elastic Stack` components (`Elasticsearch`, `Logstash`, `Bea
 
 ## Commands/Tools Used
 
-```text
+```KQL
 # Free-text KQL search in Kibana Discover:
 "United States"
 
