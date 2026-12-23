@@ -18,6 +18,7 @@ Each writeup covers what I actually learned and practised in a room, rather than
 | 12-16-2026 | [SOC Metrics](12-16-2026-SOC-Metrics.md) | Alerts Count, False Positive Rate, Alert Escalation Rate, Threat Detection Rate, SLA, MTTD, MTTA, MTTR, SOC Performance Improvement |
 | 12-21-2026 | [Introduction to EDR](12-21-2026-Introduction-to-EDR.md) | EDR, Agent/Sensor, EDR Telemetry, Behavior/Anomaly Detection, Endpoint Isolation |
 | 12-21-2026 | [Splunk Basics](12-21-2026-Splunk_Basics.md) | SIEM, Splunk, Forwarder, Indexer, Search Head, SPL, Data Upload |
+| 12-23-2026 | [Elastic Stack: The Basics](12-23-2026-Elastic_Stack-The_Basics.md) | Elastic Stack, Elasticsearch, Logstash, Beats, Kibana, KQL, Discover, Index Patterns |
 
 
 
