@@ -20,6 +20,7 @@ Each writeup covers what I actually learned and practised in a room, rather than
 | 12-21-2026 | [Splunk Basics](12-21-2026-Splunk_Basics.md) | SIEM, Splunk, Forwarder, Indexer, Search Head, SPL, Data Upload |
 | 12-23-2026 | [Elastic Stack: The Basics](12-23-2026-Elastic_Stack-The_Basics.md) | Elastic Stack, Elasticsearch, Logstash, Beats, Kibana, KQL, Discover, Index Patterns |
 | 12-23-2026 | [Introduction to SOAR](12-23-2026-SOAR-Introduction.md) | SOAR, Orchestration, Automation, Response, Playbooks, Threat Intelligence |
+| 12-24-2026 | [Pyramid of Pain](12-24-2026-Pyramid-of-Pain.md) | Pyramid of Pain, IOCs, Hashes, Fast Flux, Punycode, Host & Network Artifacts, YARA, Fuzzy Hashing (SSDeep), TTPs, MITRE ATT&CK |
 
 
 
