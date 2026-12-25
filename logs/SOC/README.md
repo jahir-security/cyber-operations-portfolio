@@ -21,6 +21,7 @@ Each writeup covers what I actually learned and practised in a room, rather than
 | 12-23-2026 | [Elastic Stack: The Basics](12-23-2026-Elastic_Stack-The_Basics.md) | Elastic Stack, Elasticsearch, Logstash, Beats, Kibana, KQL, Discover, Index Patterns |
 | 12-23-2026 | [Introduction to SOAR](12-23-2026-SOAR-Introduction.md) | SOAR, Orchestration, Automation, Response, Playbooks, Threat Intelligence |
 | 12-24-2026 | [Pyramid of Pain](12-24-2026-Pyramid-of-Pain.md) | Pyramid of Pain, IOCs, Hashes, Fast Flux, Punycode, Host & Network Artifacts, YARA, Fuzzy Hashing (SSDeep), TTPs, MITRE ATT&CK |
+| 12-25-2026 | [Cyber Kill Chain](12-25-2026-Cyber-Kill-Chain.md) | Attack Stages, OSINT, Exploitation, Persistence, Command and Control, Actions on Objectives |
 
 
 
